@@ -2,3 +2,9 @@ img{
     width: 500px;
     height: 500px;
 }
+body{
+    text-align: center;
+    font-family: 'Arial';
+    background: rgb(171, 201, 171);
+    color: rgb(51, 36, 7);
+}
