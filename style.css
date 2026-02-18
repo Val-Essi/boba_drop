@@ -8,3 +8,6 @@ body{
     background: rgb(171, 201, 171);
     color: rgb(51, 36, 7);
 }
+p{
+    font-size: 17px;
+}
